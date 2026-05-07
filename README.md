@@ -1,5 +1,7 @@
 # SpatialTemporalFusion
 
+[English README](./README_EN.md)
+
 基于 ENVI/IDL 的时空融合工具代码集合，包含 4 种典型时空融合算法：
 
 - STARFM
@@ -9,6 +11,10 @@
 
 这份仓库整理自你提供的 `blending-code1-2.zip`，原始使用说明来自陈晋课题组页面：
 [时空融合集合工具](https://www.chen-lab.club/?page_id=18952&post_type=products)
+
+## 许可协议
+
+本仓库采用 [BSD 3-Clause License](./LICENSE)。
 
 ## 仓库内容
 
