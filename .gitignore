@@ -1,0 +1,10 @@
+temp/
+Cut_images/
+*.sav
+*.dat
+*.hdr
+*.img
+*.aux
+*.xml
+*.log
+.DS_Store
